@@ -1,0 +1,30 @@
+{
+  "name": "نظام الفخامة AI",
+  "short_name": "الفخامة",
+  "description": "Al-Fakhama Operational Suite",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4fb",
+  "theme_color": "#7c3aed",
+  "dir": "rtl",
+  "lang": "ar",
+  "orientation": "any",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
